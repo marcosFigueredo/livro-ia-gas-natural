@@ -35,7 +35,7 @@ fpr, tpr, _ = roc_curve(svm_clf.y_te, svm_clf.escore)
 fpr_0 = np.mean(svm_clf.y_pred[svm_clf.y_te == 0])
 tpr_0 = np.mean(svm_clf.y_pred[svm_clf.y_te == 1])
 
-fig, ax = plt.subplots(figsize=(6.0, 4.6))
+fig, ax = plt.subplots(figsize=(4.9, 3.75))
 ax.plot(
     fpr, tpr, color="black", lw=2.0,
     label=f"SVM (AUC = {fmt_br(svm_clf.auc, 4)})",

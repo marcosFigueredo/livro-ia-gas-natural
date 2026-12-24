@@ -29,7 +29,7 @@ plt.rcParams.update({
 })
 
 # --- Avaliação da regressão (série + dispersão) ---
-fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.5, 4.0))
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.6, 3.2))
 
 janela = 60
 t = np.arange(janela)

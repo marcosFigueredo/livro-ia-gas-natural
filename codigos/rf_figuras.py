@@ -31,7 +31,7 @@ plt.rcParams.update({
 })
 
 # --- Figura 1: Avaliação da regressão (série + dispersão) ---
-fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.5, 4.0))
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.6, 3.2))
 
 janela = 60
 t = np.arange(janela)
@@ -78,7 +78,7 @@ fpr, tpr, thresholds = roc_curve(rf_clf.y_te, rf_clf.y_prob)
 idx_05 = int(np.argmin(np.abs(thresholds - 0.5)))
 fpr_05, tpr_05 = fpr[idx_05], tpr[idx_05]
 
-fig, ax = plt.subplots(figsize=(6.0, 4.6))
+fig, ax = plt.subplots(figsize=(4.9, 3.75))
 ax.plot(
     fpr, tpr, color="black", lw=2.0,
     label=f"Random Forest (AUC = {fmt_br(rf_clf.auc, 4)})",
