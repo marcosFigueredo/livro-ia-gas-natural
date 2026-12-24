@@ -28,6 +28,8 @@ python codigos/gb_regressao.py
 python codigos/xgb_regressao.py
 python codigos/svr_regressao.py
 python codigos/rf_figuras.py
+python codigos/gb_figuras.py
+python codigos/xgb_figuras.py
 python codigos/svr_figuras.py
 ```
 
@@ -50,6 +52,8 @@ python codigos/svr_regressao.py > codigos/saidas/svr_regressao.txt
 | `gb_regressao.py` | 1 | Regressão com `GradientBoostingRegressor` nos mesmos dados de `rf_regressao.py`. |
 | `xgb_regressao.py` | 1 | Regressão com `XGBRegressor` nos mesmos dados de `rf_regressao.py`. |
 | `svr_regressao.py` | 1 | Regressão com `SVR` (kernel RBF, entradas padronizadas) nos mesmos dados de `rf_regressao.py`. |
+| `gb_figuras.py` | 1 | Gera `figuras/gb_regressao.png` em P&B (300 dpi). |
+| `xgb_figuras.py` | 1 | Gera `figuras/xgb_regressao.png` em P&B (300 dpi). |
 | `svr_figuras.py` | 1 | Gera `figuras/svr_regressao.png` em P&B (300 dpi). |
 | `rf_figuras.py` | 1 | Gera `figuras/rf_regressao.png` e `figuras/rf_roc.png` em P&B (300 dpi) a partir dos resultados dos dois scripts acima. |
 
