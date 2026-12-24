@@ -1,0 +1,49 @@
+# Inteligência artificial aplicada ao gás natural: códigos
+
+Scripts Python reproduzíveis de aprendizado de máquina aplicado ao gás natural. Todos os dados são sintéticos e têm finalidade didática.
+
+## Dependências
+
+- Python 3.10+
+- `numpy`
+- `pandas`
+- `scikit-learn`
+- `xgboost`
+- `matplotlib`
+
+Instalação, com as versões usadas para gerar as saídas do livro:
+
+```powershell
+pip install -r codigos/requirements.txt
+```
+
+## Execução
+
+Na raiz do projeto, execute o script desejado:
+
+```powershell
+python codigos/rf_regressao.py
+python codigos/rf_classificacao.py
+python codigos/gb_regressao.py
+python codigos/xgb_regressao.py
+python codigos/rf_figuras.py
+```
+
+Para salvar a saída utilizada pelo LaTeX:
+
+```powershell
+python codigos/rf_regressao.py > codigos/saidas/rf_regressao.txt
+python codigos/rf_classificacao.py > codigos/saidas/rf_classificacao.txt
+python codigos/gb_regressao.py > codigos/saidas/gb_regressao.txt
+python codigos/xgb_regressao.py > codigos/saidas/xgb_regressao.txt
+```
+
+## Índice
+
+| Script | Capítulo | Descrição |
+| --- | --- | --- |
+| `rf_regressao.py` | 1 | Regressão com `RandomForestRegressor` em série sintética de consumo industrial de gás natural (métricas e importância dos atributos). |
+| `rf_classificacao.py` | 1 | Classificação binária com `RandomForestClassifier` para detecção sintética de condições operacionais anômalas em gasoduto (métricas e ROC-AUC). |
+| `gb_regressao.py` | 1 | Regressão com `GradientBoostingRegressor` nos mesmos dados de `rf_regressao.py`. |
+| `xgb_regressao.py` | 1 | Regressão com `XGBRegressor` nos mesmos dados de `rf_regressao.py`. |
+| `rf_figuras.py` | 1 | Gera `figuras/rf_regressao.png` e `figuras/rf_roc.png` em P&B (300 dpi) a partir dos resultados dos dois scripts acima. |

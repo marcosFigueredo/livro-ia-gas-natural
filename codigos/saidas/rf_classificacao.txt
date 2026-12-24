@@ -1,0 +1,3 @@
+Obs. 0 (teste) | Prob.: 0.00 | Prev.: 0 | Real: 0
+Acc: 0.920 | Prec: 0.852 | Sens: 0.657 | F1: 0.742 | AUC: 0.9310
+Importância: queda_p: 0.441 | ruido_ac: 0.263 | desvio_q: 0.237 | temp_c: 0.060

@@ -1,0 +1,3 @@
+Obs. 0 (teste) | Previsto: 139.50 | Real: 133.98 m³/h
+MAE: 4.07 m³/h | RMSE: 5.05 m³/h | MAPE: 3.28% | R²: 0.9275
+Importância: prod: 0.860 | util: 0.077 | temp: 0.051 | press: 0.011
