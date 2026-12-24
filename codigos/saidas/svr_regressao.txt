@@ -1,0 +1,3 @@
+Obs. 0 (teste) | Previsto: 139.13 | Real: 133.98 m³/h
+MAE: 4.39 m³/h | RMSE: 5.42 m³/h | MAPE: 3.56% | R²: 0.9164
+Vetores de suporte: 344 de 480 amostras de treinamento
