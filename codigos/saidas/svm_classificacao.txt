@@ -1,0 +1,3 @@
+Obs. 0 (teste) | f(x): -1.43 | Prev.: 0 | Real: 0
+Acc: 0.940 | Prec: 0.897 | Sens: 0.743 | F1: 0.812 | AUC: 0.9203
+Vetores de suporte: 122 de 600 amostras de treinamento

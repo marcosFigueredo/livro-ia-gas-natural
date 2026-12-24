@@ -26,10 +26,12 @@ python codigos/rf_regressao.py
 python codigos/rf_classificacao.py
 python codigos/gb_regressao.py
 python codigos/xgb_regressao.py
+python codigos/svm_classificacao.py
 python codigos/svr_regressao.py
 python codigos/rf_figuras.py
 python codigos/gb_figuras.py
 python codigos/xgb_figuras.py
+python codigos/svm_figuras.py
 python codigos/svr_figuras.py
 ```
 
@@ -40,6 +42,7 @@ python codigos/rf_regressao.py > codigos/saidas/rf_regressao.txt
 python codigos/rf_classificacao.py > codigos/saidas/rf_classificacao.txt
 python codigos/gb_regressao.py > codigos/saidas/gb_regressao.txt
 python codigos/xgb_regressao.py > codigos/saidas/xgb_regressao.txt
+python codigos/svm_classificacao.py > codigos/saidas/svm_classificacao.txt
 python codigos/svr_regressao.py > codigos/saidas/svr_regressao.txt
 ```
 
@@ -51,6 +54,8 @@ python codigos/svr_regressao.py > codigos/saidas/svr_regressao.txt
 | `rf_classificacao.py` | 1 | Classificação binária com `RandomForestClassifier` para detecção sintética de condições operacionais anômalas em gasoduto (métricas e ROC-AUC). |
 | `gb_regressao.py` | 1 | Regressão com `GradientBoostingRegressor` nos mesmos dados de `rf_regressao.py`. |
 | `xgb_regressao.py` | 1 | Regressão com `XGBRegressor` nos mesmos dados de `rf_regressao.py`. |
+| `svm_classificacao.py` | 1 | Classificação com `SVC` (kernel RBF, entradas padronizadas) nos mesmos dados de `rf_classificacao.py`. |
+| `svm_figuras.py` | 1 | Gera `figuras/svm_roc.png` em P&B (300 dpi). |
 | `svr_regressao.py` | 1 | Regressão com `SVR` (kernel RBF, entradas padronizadas) nos mesmos dados de `rf_regressao.py`. |
 | `gb_figuras.py` | 1 | Gera `figuras/gb_regressao.png` em P&B (300 dpi). |
 | `xgb_figuras.py` | 1 | Gera `figuras/xgb_regressao.png` em P&B (300 dpi). |
