@@ -47,3 +47,7 @@ python codigos/xgb_regressao.py > codigos/saidas/xgb_regressao.txt
 | `gb_regressao.py` | 1 | Regressão com `GradientBoostingRegressor` nos mesmos dados de `rf_regressao.py`. |
 | `xgb_regressao.py` | 1 | Regressão com `XGBRegressor` nos mesmos dados de `rf_regressao.py`. |
 | `rf_figuras.py` | 1 | Gera `figuras/rf_regressao.png` e `figuras/rf_roc.png` em P&B (300 dpi) a partir dos resultados dos dois scripts acima. |
+
+## Licença
+
+Distribuído sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE).
