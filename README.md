@@ -9,6 +9,7 @@ Scripts Python reproduzíveis de aprendizado de máquina aplicado ao gás natura
 - `pandas`
 - `scikit-learn`
 - `xgboost`
+- `torch` (LSTM, RNN e GRU)
 - `matplotlib`
 
 Instalação, com as versões usadas para gerar as saídas do livro:
@@ -29,12 +30,16 @@ python codigos/xgb_regressao.py
 python codigos/svm_classificacao.py
 python codigos/svr_regressao.py
 python codigos/mlp_regressao.py
+python codigos/lstm_regressao.py
+python codigos/rnn_regressao.py
+python codigos/gru_regressao.py
 python codigos/rf_figuras.py
 python codigos/gb_figuras.py
 python codigos/xgb_figuras.py
 python codigos/svm_figuras.py
 python codigos/svr_figuras.py
 python codigos/mlp_figuras.py
+python codigos/lstm_figuras.py
 ```
 
 Para salvar a saída utilizada pelo LaTeX:
@@ -47,6 +52,9 @@ python codigos/xgb_regressao.py > codigos/saidas/xgb_regressao.txt
 python codigos/svm_classificacao.py > codigos/saidas/svm_classificacao.txt
 python codigos/svr_regressao.py > codigos/saidas/svr_regressao.txt
 python codigos/mlp_regressao.py > codigos/saidas/mlp_regressao.txt
+python codigos/lstm_regressao.py > codigos/saidas/lstm_regressao.txt
+python codigos/rnn_regressao.py > codigos/saidas/rnn_regressao.txt
+python codigos/gru_regressao.py > codigos/saidas/gru_regressao.txt
 ```
 
 ## Índice
@@ -65,6 +73,10 @@ python codigos/mlp_regressao.py > codigos/saidas/mlp_regressao.txt
 | `svr_figuras.py` | 1 | Gera `figuras/svr_regressao.png` em P&B (300 dpi). |
 | `mlp_regressao.py` | 1 | Regressão com `MLPRegressor` (rede 4-32-16-1) nos mesmos dados de `rf_regressao.py`. |
 | `mlp_figuras.py` | 1 | Gera `figuras/mlp_regressao.png` em P&B (300 dpi). |
+| `lstm_regressao.py` | 1 | Previsão do consumo na próxima hora com LSTM (PyTorch), a partir de janelas de 24 h de uma série horária sintética. |
+| `lstm_figuras.py` | 1 | Gera `figuras/lstm_regressao.png` em P&B (300 dpi). |
+| `rnn_regressao.py` | 1 (somente no repositório) | Mesma previsão e mesmos dados de `lstm_regressao.py`, com RNN convencional. |
+| `gru_regressao.py` | 1 (somente no repositório) | Mesma previsão e mesmos dados de `lstm_regressao.py`, com GRU. |
 | `rf_figuras.py` | 1 | Gera `figuras/rf_regressao.png` e `figuras/rf_roc.png` em P&B (300 dpi) a partir dos resultados dos dois scripts acima. |
 
 ## Licença

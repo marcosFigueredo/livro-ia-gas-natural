@@ -1,0 +1,4 @@
+Obs. 0 (teste) | Previsto: 112.44 | Real: 121.55 m³/h
+MAE: 2.63 m³/h | RMSE: 3.29 m³/h | MAPE: 2.24% | R²: 0.9187
+Parâmetros: 4769 | Épocas: 60 | Perda final: 0.0691
+Referência (persistência) | RMSE: 4.32 m³/h
